@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=3500&pause=800&color=6366F1&center=true&vCenter=true&multiline=true&width=700&height=100&lines=%F0%9F%92%BB+CodeSnipper" alt="CodeSnipper" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=3500&pause=800&color=6366F1&center=true&vCenter=true&multiline=true&width=700&height=100&lines=%F0%9F%92%BB+MyRa.snippet" alt="MyRa.snippet" />
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Algorithm+Study+Deck+%26+Playground;Code+Runner+%7C+PDF+Exporter+%7C+Admin+Panel;Built+with+Next.js+%2B+Prisma+%2B+Tailwind" alt="Subtitle" />
 </div>
@@ -19,7 +19,7 @@
 
 ---
 
-## ✨ What is CodeSnipper?
+## ✨ What is MyRa.snippet?
 
 > A **premium algorithm study deck and playground** — manage DSA problems, write and run code in 6+ languages, build structured approaches (Brute Force → Better → Optimal), save test cases, and export beautifully formatted PDF study sheets with **syntax-highlighted code**.
 
@@ -28,7 +28,7 @@
 ## 🏗️ Folder Structure
 
 ```
-codesnipper/
+myra-snippet/
 │
 ├── 📁 user-app/                    # User Playground (Port 3000)
 │   ├── prisma/
